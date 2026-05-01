@@ -120,7 +120,7 @@ if torch.cuda.is_available():
 
 # Print model summary
 print('Name: ROSHINI A')
-print('Register Number: 2122242302337')
+print('Register Number: 212224230233')
 summary(model, input_size=(1, 28, 28))
 
 model = CNNClassifier()
